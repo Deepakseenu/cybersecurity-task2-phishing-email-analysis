@@ -1,0 +1,6 @@
+ - The URL was analyzed in VirusTotal.
+        - **Score: 0 detections** out of 90 vendors.
+        - Although no vendors flagged it, the domain is highly suspicious due to:
+        - Insecure `http`
+        - Not an official PayPal domain
+        - Used in a phishing email

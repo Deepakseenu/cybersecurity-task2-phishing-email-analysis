@@ -1,0 +1,26 @@
+📌 MXToolbox Email Header Analyzer
+
+🔗 Tool Link:
+https://mxtoolbox.com/EmailHeaders.aspx
+
+🧠 What It Does:
+Analyzes raw email headers to trace the source of an email
+Detects email spoofing, SPF failures, and relay hops
+
+Helps validate sender authenticity by checking:
+
+SPF (Sender Policy Framework)
+DKIM (DomainKeys Identified Mail)
+DMARC (Domain-based Message Authentication)
+
+📍 Example Analysis:
+In your simulated phishing email:
+
+From: services@paypal-accounts.com
+Return-Path: <support@paypal.com>
+Received-SPF: Fail (paypal.com: domain does not designate this IP)
+
+🚩 Findings:
+SPF check failed → domain spoofing
+Mismatch between Return-Path and From header
+Email may not be from who it claims to be

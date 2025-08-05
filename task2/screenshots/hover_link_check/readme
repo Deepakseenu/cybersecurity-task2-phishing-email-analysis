@@ -1,0 +1,5 @@
+### 🔍 Mismatched URL (Hover Link Inspection)
+
+- **Displayed Link:** `https://www.paypal.com/verify`
+- **Actual Link on Hover:** `http://paypal.loginverify-secure.com`
+- This mismatch is a clear phishing technique — trying to fool the user with a legitimate-looking link, while redirecting to a malicious domain.
